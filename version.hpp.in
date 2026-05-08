@@ -1,0 +1,5 @@
+#pragma once
+
+#define NEURON_VERSION_MAJOR @neurongamings_VERSION_MAJOR@
+#define NEURON_VERSION_MINOR @neurongamings_VERSION_MINOR@
+#define NEURON_VERSION_PATCH @neurongamings_VERSION_PATCH@
